@@ -1,0 +1,396 @@
+{
+  "split_sizes": {
+    "train": 18975,
+    "cal": 3988,
+    "test": 4038
+  },
+  "split_pos_rates": {
+    "train": 0.5096706192358367,
+    "cal": 0.5165496489468405,
+    "test": 0.516097077761268
+  },
+  "unique_subjects": {
+    "train": 15685,
+    "cal": 3361,
+    "test": 3362
+  },
+  "nb_uncalibrated": {
+    "auroc": 0.6854360954545723,
+    "auprc": 0.6842536891688701,
+    "brier": 0.23083754531177558
+  },
+  "nb_calibrated": {
+    "auroc": 0.6854360954545723,
+    "auprc": 0.6842536891688701,
+    "brier": 0.22428815303123598
+  },
+  "lr_frequentist": {
+    "auroc": 0.6253916863287474,
+    "auprc": 0.6535644573157794,
+    "brier": 0.23685429907974384
+  },
+  "features_continuous": [
+    "anchor_age",
+    "temperature",
+    "heartrate",
+    "o2sat",
+    "sbp",
+    "dbp",
+    "pain_num",
+    "n_home_meds"
+  ],
+  "features_categorical": [
+    "gender",
+    "cc_category",
+    "acuity",
+    "arrival_transport"
+  ],
+  "n_dropped_nan": 1103,
+  "blr_bayesian": {
+    "auroc": 0.6243,
+    "auprc": 0.6521,
+    "brier": 0.2371,
+    "n_train_subsample": 5000,
+    "n_chains": 2,
+    "n_draws": 2000,
+    "n_tune": 1000
+  },
+  "blr_coefficients": {
+    "anchor_age": {
+      "mean": 0.153,
+      "sd": 0.035,
+      "hdi_3%": 0.094,
+      "hdi_97%": 0.223
+    },
+    "temperature": {
+      "mean": 0.049,
+      "sd": 0.03,
+      "hdi_3%": -0.004,
+      "hdi_97%": 0.106
+    },
+    "heartrate": {
+      "mean": 0.078,
+      "sd": 0.03,
+      "hdi_3%": 0.023,
+      "hdi_97%": 0.134
+    },
+    "o2sat": {
+      "mean": -0.001,
+      "sd": 0.03,
+      "hdi_3%": -0.055,
+      "hdi_97%": 0.057
+    },
+    "sbp": {
+      "mean": 0.01,
+      "sd": 0.036,
+      "hdi_3%": -0.058,
+      "hdi_97%": 0.078
+    },
+    "dbp": {
+      "mean": 0.009,
+      "sd": 0.033,
+      "hdi_3%": -0.056,
+      "hdi_97%": 0.068
+    },
+    "pain_num": {
+      "mean": 0.237,
+      "sd": 0.033,
+      "hdi_3%": 0.173,
+      "hdi_97%": 0.296
+    },
+    "n_home_meds": {
+      "mean": 0.151,
+      "sd": 0.035,
+      "hdi_3%": 0.082,
+      "hdi_97%": 0.212
+    },
+    "gender_enc": {
+      "mean": -0.004,
+      "sd": 0.061,
+      "hdi_3%": -0.124,
+      "hdi_97%": 0.104
+    },
+    "cc_category_enc": {
+      "mean": -0.008,
+      "sd": 0.008,
+      "hdi_3%": -0.023,
+      "hdi_97%": 0.006
+    },
+    "acuity_enc": {
+      "mean": -0.756,
+      "sd": 0.182,
+      "hdi_3%": -1.084,
+      "hdi_97%": -0.418
+    },
+    "arrival_transport_enc": {
+      "mean": -0.232,
+      "sd": 0.035,
+      "hdi_3%": -0.294,
+      "hdi_97%": -0.163
+    }
+  },
+  "sensitivity_los_threshold": {
+    "3h": {
+      "positive_rate": 0.6190511462538425,
+      "n_model": 27001,
+      "auroc": 0.6693270295368847,
+      "auprc": 0.7530005863010297,
+      "brier": 0.21681356356006182
+    },
+    "4h": {
+      "positive_rate": 0.5116477167512314,
+      "n_model": 27001,
+      "auroc": 0.6854360954545723,
+      "auprc": 0.6842536891688701,
+      "brier": 0.22428815303123598
+    },
+    "6h": {
+      "positive_rate": 0.4370578867449354,
+      "n_model": 27001,
+      "auroc": 0.6931997093977966,
+      "auprc": 0.6232329894807818,
+      "brier": 0.22061572960642453
+    }
+  },
+  "sensitivity_esi_subgroup": {
+    "ESI-4": {
+      "n": 26056,
+      "pos_rate": 0.518920785999386,
+      "auroc": 0.6778416950766881,
+      "auprc": 0.6749855135012831,
+      "brier": 0.22669467013974265
+    },
+    "ESI-5": {
+      "n": 945,
+      "pos_rate": 0.3111111111111111,
+      "auroc": 0.8024976873265495,
+      "auprc": 0.6403820530823569,
+      "brier": 0.20106322405299118
+    }
+  },
+  "sensitivity_category_exclusion": {
+    "baseline_full": {
+      "n_total": 27001,
+      "n_train": 18975,
+      "n_cal": 3988,
+      "n_test": 4038,
+      "pos_rate": 0.5116477167512314,
+      "auroc": 0.6854360954545723,
+      "auprc": 0.6842536891688701,
+      "brier": 0.22428815303123598
+    },
+    "exclude_injury_trauma": {
+      "n_total": 17456,
+      "n_train": 12200,
+      "n_cal": 2635,
+      "n_test": 2621,
+      "pos_rate": 0.5630155820348305,
+      "auroc": 0.6796094908551656,
+      "auprc": 0.712918194191768,
+      "brier": 0.22191028017204642
+    },
+    "only_injury_trauma": {
+      "n_total": 9545,
+      "n_train": 6686,
+      "n_cal": 1427,
+      "n_test": 1432,
+      "pos_rate": 0.4177056050288109,
+      "auroc": 0.6576504061622126,
+      "auprc": 0.5712529666451948,
+      "brier": 0.22683871872706063
+    },
+    "exclude_injury_procedural": {
+      "n_total": 13880,
+      "n_train": 9728,
+      "n_cal": 2075,
+      "n_test": 2077,
+      "pos_rate": 0.5922910662824208,
+      "auroc": 0.674702680834173,
+      "auprc": 0.7134719593817838,
+      "brier": 0.22123335753091838
+    }
+  },
+  "bootstrap_ci_main": {
+    "nb_cal": {
+      "auroc_mean": 0.6851754309659445,
+      "auroc_lo": 0.6684823054614468,
+      "auroc_hi": 0.7010286849467469,
+      "auprc_mean": 0.6842656461225846,
+      "auprc_lo": 0.662275944577678,
+      "auprc_hi": 0.7054015929247036,
+      "n": 4038
+    },
+    "lr_freq": {
+      "auroc_mean": 0.6252030914639797,
+      "auroc_lo": 0.6074258628401402,
+      "auroc_hi": 0.6414042783868993,
+      "auprc_mean": 0.6535360599086438,
+      "auprc_lo": 0.6315087502539154,
+      "auprc_hi": 0.6745380702967543,
+      "n": 4038
+    },
+    "blr_bayes": {
+      "auroc_mean": 0.6240742616221637,
+      "auroc_lo": 0.6059691939392428,
+      "auroc_hi": 0.64067409676661,
+      "auprc_mean": 0.6520995073091183,
+      "auprc_lo": 0.6300669131352512,
+      "auprc_hi": 0.6731440654302459,
+      "n": 4038
+    }
+  },
+  "bootstrap_ci_by_category": {
+    "extremity_injury": {
+      "auroc_mean": 0.6681214498994889,
+      "auroc_lo": 0.6380117935743823,
+      "auroc_hi": 0.699222926261755,
+      "auprc_mean": 0.5753605040133307,
+      "auprc_lo": 0.5276238993437034,
+      "auprc_hi": 0.6202556914843019,
+      "n": 1211
+    },
+    "other": {
+      "auroc_mean": 0.6468680494083129,
+      "auroc_lo": 0.6103383179777516,
+      "auroc_hi": 0.6858647687566235,
+      "auprc_mean": 0.6624749747805551,
+      "auprc_lo": 0.6115949557482907,
+      "auprc_hi": 0.7128027681799808,
+      "n": 733
+    },
+    "laceration_wound": {
+      "auroc_mean": 0.6019478259448947,
+      "auroc_lo": 0.5535378438325054,
+      "auroc_hi": 0.6545405647928957,
+      "auprc_mean": 0.606904002683019,
+      "auprc_lo": 0.5451997309478677,
+      "auprc_hi": 0.6687694727721498,
+      "n": 488
+    },
+    "back_neck_pain": {
+      "auroc_mean": 0.6490510833259979,
+      "auroc_lo": 0.5871565444359562,
+      "auroc_hi": 0.7090383616935754,
+      "auprc_mean": 0.8619891363629963,
+      "auprc_lo": 0.8147680844821994,
+      "auprc_hi": 0.9073810516213263,
+      "n": 383
+    },
+    "ent_ear_eye": {
+      "auroc_mean": 0.572347333836916,
+      "auroc_lo": 0.5039955712976247,
+      "auroc_hi": 0.6371684573047364,
+      "auprc_mean": 0.5545084019756182,
+      "auprc_lo": 0.46738040956674637,
+      "auprc_hi": 0.635595592985554,
+      "n": 283
+    },
+    "fall_trauma": {
+      "auroc_mean": 0.5747335275454306,
+      "auroc_lo": 0.49340399973910015,
+      "auroc_hi": 0.6504978243558479,
+      "auprc_mean": 0.5906201416094125,
+      "auprc_lo": 0.4878694726406319,
+      "auprc_hi": 0.6863709054621457,
+      "n": 208
+    },
+    "skin_rash": {
+      "auroc_mean": 0.47138973237331117,
+      "auroc_lo": 0.375497449461553,
+      "auroc_hi": 0.5717469262295083,
+      "auprc_mean": 0.478616665033589,
+      "auprc_lo": 0.3621872821916961,
+      "auprc_hi": 0.5988435340162584,
+      "n": 142
+    },
+    "urinary_abdominal": {
+      "auroc_mean": 0.6106121402548057,
+      "auroc_lo": 0.4745615017166741,
+      "auroc_hi": 0.7359471117646224,
+      "auprc_mean": 0.853073303223076,
+      "auprc_lo": 0.7685532105836874,
+      "auprc_hi": 0.9189664043196205,
+      "n": 101
+    },
+    "animal_bite_rabies": {
+      "auroc_mean": 0.5037097087006095,
+      "auroc_lo": 0.36192675661321394,
+      "auroc_hi": 0.640956430475176,
+      "auprc_mean": 0.7413119891401091,
+      "auprc_lo": 0.6187630964880346,
+      "auprc_hi": 0.8694590384806977,
+      "n": 92
+    },
+    "dental": {
+      "auroc_mean": 0.642785184938321,
+      "auroc_lo": 0.520962962962963,
+      "auroc_hi": 0.7563966836734693,
+      "auprc_mean": 0.7368735101262919,
+      "auprc_lo": 0.6129713832812989,
+      "auprc_hi": 0.8421212709203174,
+      "n": 81
+    },
+    "suture_staple_removal": {
+      "auroc_mean": 0.812111277915342,
+      "auroc_lo": 0.7101449275362319,
+      "auroc_hi": 0.8985507246376812,
+      "auprc_mean": 0.11514151188495261,
+      "auprc_lo": 0.05,
+      "auprc_hi": 0.2727272727272727,
+      "n": 70
+    },
+    "respiratory": {
+      "auroc_mean": 0.6582273499449892,
+      "auroc_lo": 0.5164444859613537,
+      "auroc_hi": 0.778725358422939,
+      "auprc_mean": 0.8315645174426095,
+      "auprc_lo": 0.730268813733993,
+      "auprc_hi": 0.9105861922897912,
+      "n": 67
+    }
+  },
+  "bootstrap_ci_by_esi": {
+    "ESI-4": {
+      "auroc_mean": 0.6826560522690671,
+      "auroc_lo": 0.6665246981046489,
+      "auroc_hi": 0.700044093147763,
+      "auprc_mean": 0.6870501430412541,
+      "auprc_lo": 0.6653793075939918,
+      "auprc_hi": 0.7103757412701939,
+      "n": 3874
+    },
+    "ESI-5": {
+      "auroc_mean": 0.7240972355578786,
+      "auroc_lo": 0.6451915900495259,
+      "auroc_hi": 0.7939471639471639,
+      "auprc_mean": 0.5621933687873402,
+      "auprc_lo": 0.42673692131999547,
+      "auprc_hi": 0.6873502805421602,
+      "n": 164
+    }
+  },
+  "sensitivity_lsa_text": {
+    "method": "TF-IDF (word 1-2grams + char 3-5grams) + TruncatedSVD n=50 \u2192 Gaussian NB (LSA in continuous block) + CategoricalNB (gender, acuity, arrival_transport)",
+    "note": "Substitute for ClinicalBERT due to sandbox disk constraints; directionally informative about whether free-text chief complaint holds more signal than 19 regex categories",
+    "auroc": 0.6645754218424925,
+    "auroc_ci_low": 0.647318099553467,
+    "auroc_ci_high": 0.6816094307321671,
+    "auprc": 0.6622587537547104,
+    "auprc_ci_low": 0.6395351400641276,
+    "auprc_ci_high": 0.6857188593505446,
+    "brier": 0.2303305635238897,
+    "n_test": 4038,
+    "svd_explained_var": 0.71907723625317
+  },
+  "sensitivity_combined_regex_lsa": {
+    "method": "Regex cc_category as categorical + LSA (TF-IDF+SVD 50-dim) added to Gaussian block",
+    "auroc": 0.6679461344120138,
+    "auroc_ci_low": 0.6509119715714492,
+    "auroc_ci_high": 0.6849545403347774,
+    "auprc": 0.6659671189649145,
+    "auprc_ci_low": 0.6433990671727869,
+    "auprc_ci_high": 0.6890720389633961,
+    "brier": 0.2298416300977728,
+    "n_test": 4038
+  }
+}
